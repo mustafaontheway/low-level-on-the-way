@@ -1,5 +1,5 @@
-# Will Rust live or die?
+# !
 
-<img width="1344" height="756" alt="Gemini_Generated_Image_9ff0220fc569d9dc" src="https://github.com/user-attachments/assets/2894f624-955d-4da2-a592-429907dd0b86" />
+<img width="1344" height="756" alt="Gemini_Generated_Image_f4d5284248161571" src="https://github.com/user-attachments/assets/fdd83ce2-00ce-4558-84ef-2f81f7d6b69e" />
 
 
